@@ -1,0 +1,10 @@
+# Palavras para o AFN de exemplo.
+# A palavra vazia deve ser escrita como epsilon.
+epsilon
+a
+b
+ab
+ba
+baba
+aaa
+bbb

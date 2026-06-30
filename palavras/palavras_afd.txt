@@ -1,0 +1,9 @@
+# Palavras para o AFD de exemplo.
+# A palavra vazia deve ser escrita como epsilon.
+epsilon
+0
+1
+10
+101
+111
+000

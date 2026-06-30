@@ -1,0 +1,14 @@
+{
+  "tipo": "AFD",
+  "descricao": "Palavras sobre {0, 1} que terminam com 1.",
+  "estados": ["q0", "q1"],
+  "alfabeto": ["0", "1"],
+  "transicoes": [
+    {"origem": "q0", "simbolo": "0", "destino": "q0"},
+    {"origem": "q0", "simbolo": "1", "destino": "q1"},
+    {"origem": "q1", "simbolo": "0", "destino": "q0"},
+    {"origem": "q1", "simbolo": "1", "destino": "q1"}
+  ],
+  "estado_inicial": "q0",
+  "estados_finais": ["q1"]
+}

@@ -1,0 +1,15 @@
+{
+  "tipo": "AFN",
+  "descricao": "Palavras sobre {a, b} que possuem ab como substring.",
+  "estados": ["q0", "q1", "q2"],
+  "alfabeto": ["a", "b"],
+  "transicoes": [
+    {"origem": "q0", "simbolo": "a", "destino": ["q0", "q1"]},
+    {"origem": "q0", "simbolo": "b", "destino": ["q0"]},
+    {"origem": "q1", "simbolo": "b", "destino": ["q2"]},
+    {"origem": "q2", "simbolo": "a", "destino": ["q2"]},
+    {"origem": "q2", "simbolo": "b", "destino": ["q2"]}
+  ],
+  "estado_inicial": "q0",
+  "estados_finais": ["q2"]
+}
